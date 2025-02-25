@@ -68,7 +68,7 @@ alt=" Schematic used to create Circuit Three">
 <caption> <h6> Table 2. A table created using Circuit One to show the limits of the LM471 operating amplifier.
 </caption>
 
-|Voltage in (V<sub>i</sub>) | Voltage Out (V<sub>o</sub>)| Expected Voltage Out (V<sub>o</sub>)| Measured Gain Expected Gain| Theoretical Gain (by resistors used)
+|Voltage in (V<sub>i</sub>) | Voltage Out (V<sub>o</sub>)| Expected Voltage Out (V<sub>o</sub>)| Measured Gain Expected Gain| Theoretical Gain (corrected to actual resistors)
 |---|---|---|---|---|
 |-14.98 Volts| 14.24 Volts| 15.09 Volts| 0.951 | 1.01
 |-13.99 Volts| 14.24 Volts| 14.09 Volts|  1.018 | 1.0
