@@ -1,7 +1,8 @@
 # Lab 4- Operational Amplifiers
 ***
 
-By: Will Faulkner and Lauren Lanham
+### By: Will Faulkner and Lauren Lanham
+### February 24, 2025
 
 ***
 ## Summary
