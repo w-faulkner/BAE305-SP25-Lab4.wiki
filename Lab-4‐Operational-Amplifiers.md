@@ -1,19 +1,107 @@
-|Voltage in (V<sub>i</sub>) | Voltage Out (V<sub>o</sub>)| Measured Gain Expected Gain| Theoretical Gain
-|---|---|---|---|
-|-14.98 Volts| 14.24 Volts| 0.951 | 1.01
-|-13.99 Volts| 14.24 Volts| 1.018 | 1.01
-|-12.01 Volts| 14.24 Volts| 1.186 | 1.01
-|-5.02 Volts| 9.19 Volts| 1.831 | 1.01 
-|0.1 Volts| 4.159 Volts| -41.590| 1.01
-|5.01 Volts| 2.122 Volts| -0.424| 1.01
-|12 Volts| 2.111 Volts| -0.176| 1.01
-|14 Volts| 2.113 Volts| -0.151| 1.01
-|15 Volts| 2.111 Volts| -0.141| 1.01
+# Lab 4- Operational Amplifiers
+***
+
+By: Will Faulkner and Lauren Lanham
+
+***
+## Summary
+
+## Materials
+* A prototyping breadboard
+* Two DC Power Supplies
+* A digital multimeter
+* A function generator
+* An oscilloscope
+* Resistors: 1 kilo-Ohm, 8.2 kilo-Ohm, two 68 kilo-Ohm, 150 kilo-ohm, 270 kilo-Ohm, 330 kilo-Ohm, 1.5 Mega-Ohm
+* A LM741 Op Amp
+* A 1 kilo-Ohm trimmer potentiometer
+
+## Assembly Procedures
+&nbsp;&nbsp;&nbsp;&nbsp; To complete this lab, three unique circuits were created. Circuit One was created using two 68 kilo-Ohm resistors, an LM 471 Op Amp, a 1 kilo-Ohm trimmer potentiometer, and connections to both D.C. power sources. Figure 1 shows the schematic provided in the lab manual along with our complete circuit. Circuit Two was created using an 8.2 kilo-Ohm resistor, a 330 kilo-Ohm resistor, an LM741 Op Amp, the oscilloscope, the function generator, and one D.C Power Supplies. Figure 2 shows the schematic provided in the lab manual and our complete circuit. For this circuit, the function generator was connected to Vi and the D.C. power source was connected to the negative input. Circuit Three was created similarly to Circuit Two. Using the same equipment, the input resistor was exchanged for a 1 kilo-Ohm resistor and the feedback resistor was changed to 1.5 Mega-Ohm. The schematic for this circuit can be found in Figure 3.
 
 <figure>
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab%204%20Circuit%201%20Graph.png
-"width="300" height="300"
-alt=" Schematic used to create Circuit Two">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab4%20C1.png" width="400" height="300"
+alt=" Schematic used to create Circuit One">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Inverting%20Op%20Amp.jpg" width="300" height="300"
+alt="Image of circuit one created on a prototyping breadboard">
+<figcaption> <h6> Figure 1. The schematic (left) provided in the lab manual to build Circuit 1 on a prototyping breadboard (right).</figcaption>
 </figure>
 </p>
+
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab4%20C2.png" width="400" height="300"
+alt=" Schematic used to create Circuit Two">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Moderate%20Gain.jpg" width="300" height="300"
+alt="Image of circuit one created on a prototyping breadboard">
+<figcaption> <h6> Figure 2. The schematic (left) provided in the lab manual to build Circuit 2 on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
+
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab4%20C3.png" width="400" height="300"
+alt=" Schematic used to create Circuit Three">
+<figcaption> <h6> Figure 2. The schematic (left) provided in the lab manual to build Circuit 2 on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
+
+## Test Results
+<p align="left">
+<caption> <h6> Table 1. A table showing our verified resistance value for each of the resistors used in this lab
+.</caption>
+
+|Resistor Value| Measured Resistance| Tolerance| Acceptable
+|---|---|---|---|
+|1 kilo-Ohm| 990 Ohms| 5%| Yes
+| 4.7 kilo-Ohm| 4.724 kilo-Ohm| 5%| Yes
+|8.2 kilo-Ohm| 8.14 kilo-Ohm| 5%| Yes
+|68 kilo-Ohm| 66.9 kilo-Ohm| 5%| Yes
+| 68 kilo-Ohm| 67.4 kilo-Ohm| 5%| Yes
+|150 kilo-Ohm| 148 kilo-Ohm| 5%| Yes
+|270 kilo-Ohm| 265.5 kilo-Ohm| 5%| Yes
+|330 kilo-Ohm| 332.5 kilo-Ohm|5% |Yes
+|1.5 Mega-Ohm| 1.496 Mega-Ohm| 5%| Yes
+
+<p align="left">
+<caption> <h6> Table 2. A table created using Circuit One to show the limits of the LM471 operating amplifier.
+</caption>
+
+|Voltage in (V<sub>i</sub>) | Voltage Out (V<sub>o</sub>)| Expected Voltage Out (V<sub>o</sub>)| Measured Gain Expected Gain| Theoretical Gain (by resistors used)
+|---|---|---|---|---|
+|-14.98 Volts| 14.24 Volts| 15.09 Volts| 0.951 | 1.01
+|-13.99 Volts| 14.24 Volts| 14.09 Volts|  1.018 | 1.0
+|-12.01 Volts| 14.24 Volts| 12.10 Volts| 1.186 | 1.01
+|-5.02 Volts| 9.19 Volts| 5.06 Volts| 1.831 | 1.01 
+|0.1 Volts| 4.159 Volts| -0.10 Volts| -41.590| 1.01
+|5.01 Volts| 2.122 Volts| -5.05 Volts| -0.424| 1.01
+|12 Volts| 2.111 Volts| -12.09 Volts| -0.176| 1.01
+|14 Volts| 2.113 Volts| -14.10 Volts| -0.151| 1.01
+|15 Volts| 2.111 Volts| -15.11 Volts| -0.141| 1.01
+
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab%204%20Circuit%201%20Graph.png" width="700" height="500"
+alt="Figure 4. A graph showing Voltage Out vs. Voltage In with a plot of expected gain values.">
+<figcaption> <h6> Figure 4. A graph showing Voltage Out vs. Voltage In with a plot of expected gain values. </figcaption>
+</figure>
+</p>
+
+<p align="left">
+<caption> <h6> Table 3. A table showing the calculated gain for the moderate gain and high gain operational amplifier circuits (Circuit Two and Circuit Three) and the theoretical gain.
+.</caption>
+
+|Circuit Number| Gain from Measured Voltage| Input Resistor| Output Resistor| Expected Gain
+|---|---|---|---|---|
+|Circuit Number 2| 41.875| 8.14 kilo-Ohm| 332.5 kilo-Ohm| 41
+|Circuit Number 3| 117| 0.990 kilo-Ohm| 1.496 Mega-Ohm| 1511
+
+## Discussions
+### Circuit One
+&nbsp;&nbsp;&nbsp;&nbsp; Evaluating our data from Circuit One we see the inverting operational amplifier performed very well. As seen in Table 2 we calculated gain based upon our input and output voltages. Since our two resistors were nearly identical, we expected to see a gain of 1.01. Comparing our estimated output voltages with the actual output and the calculated gain with what we measured we can say that for certain voltages this operational amplifier performs well. Once we started inputting positive voltage through Vi our gain and output voltages change drastically from what we expect to see. For this reason, we can say that the LM741 operational amplifier is not symmetric as the positive performance does not equal the negative performance. Figure 4 shows how the gain stayed relatively constant through our different voltages. Due to the scale of the graph, it makes it hard to see where the performance drops. Another thing we noticed was a very obscure point when we set the input voltage close to 0, which we are unsure if it is an error in our measurements or valid data. With more time we would have liked to repeat this circuit to validate our measurements
+### Circuit Two
+&nbsp;&nbsp;&nbsp;&nbsp; Circuit Two was a moderate gain inverting amplifier. As seen in Table 3, this circuit still performed well based on our expected gain. By diving our feedback resistor and the input resistor we expected a gain of 41. Like Circuit One, this circuit did not reach the maximum output voltage possible by the LM471 operation amplifier as the values we measured and calculated were fairly similar.
+### Circuit Three
+&nbsp;&nbsp;&nbsp;&nbsp; Circuit 3 was very similar in setup to Circuit Two, however, the input resistor and feedback resistors were changed to create a high-gain inverting operating amplifier. However, this is when we started to see the maximum output voltage and the LM471 inverting operating amplifier. This circuit performed poorly as seen in Table 3. We expected a gain out of 1511 but only got a gain of 117. As we mentioned before this is because of the voltage output being limited by the amplifier. 
+
