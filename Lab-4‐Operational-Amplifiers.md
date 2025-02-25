@@ -95,7 +95,7 @@ alt=" Screen of Oscilloscope used to calculate moderate gain">
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab%204%20Circuit%201%20Graph.png" width="700" height="500"
 alt="Figure 5. A graph showing Voltage Out vs. Voltage In with a plot of expected gain values.">
-<figcaption> <h6> Figure 4. A graph showing Voltage Out vs. Voltage In with a plot of expected gain values. </figcaption>
+<figcaption> <h6> Figure 5. A graph showing Voltage Out vs. Voltage In with a plot of expected gain values. </figcaption>
 </figure>
 </p>
 
