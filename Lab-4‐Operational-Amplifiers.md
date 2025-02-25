@@ -87,9 +87,9 @@ alt=" Screen of Oscilloscope used to calculate moderate gain">
 |-5.02 Volts| 9.19 Volts| 5.06 Volts| 1.831 | 1.01 
 |0.1 Volts| 4.159 Volts| -0.10 Volts| -41.590| 1.01
 |5.01 Volts| 2.122 Volts| -5.05 Volts| -0.424| 1.01
-|12 Volts| 2.111 Volts| -12.09 Volts| -0.176| 1.01
-|14 Volts| 2.113 Volts| -14.10 Volts| -0.151| 1.01
-|15 Volts| 2.111 Volts| -15.11 Volts| -0.141| 1.01
+|12.02 Volts| 2.111 Volts| -12.09 Volts| -0.176| 1.01
+|13.98 Volts| 2.113 Volts| -14.10 Volts| -0.151| 1.01
+|15.78 Volts| 2.111 Volts| -15.11 Volts| -0.141| 1.01
 
 <figure>
 <p align="left">
