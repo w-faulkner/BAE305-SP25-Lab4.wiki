@@ -50,6 +50,14 @@ A function generator
 An oscilloscope
 ## Test Procedures
 At the beginning of the lab, we tested all of the resistors with a multimeter. It is important to know the actual resistance of the resistor in order to have an accurate hypothesis for theoretical problems. When you do the calculations, using the actual value will give you a better idea of what is happening with the measured data. The first circuit we built was a unity gain inverting ap amp. Refer to Figure 1 for the schematic. Using the potentiometer, we changed the output nine times between 15 volts and negative 15 volts. We used the multimeter to measure the voltage output. Next, we created a moderate gain op-amp (see figure two). The function generator was set to 100mV and 2 kHz. Then, it was connected to Vi. Using the oscilloscope, we calculated the gain of the circuit. Figure 4 shows how we calculated the gain by measuring the minimum and maximum voltages of the two voltages. After we recorded the data, we created a high gain inverting op amp in figure three. This time, we set the function generator to 10mV and 2kHz and calculated the gain of the circuit. 
+<figure>
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Lab4%20C3.png" width="400" height="300"
+alt=" Schematic used to create Circuit Three">
+<figcaption> <h6> Figure 3. The schematic (left) provided in the lab manual to build Circuit 2 on a prototyping breadboard (right).</figcaption>
+</figure>
+</p>
+
 ## Test Results
 <p align="left">
 <caption> <h6> Table 1. A table showing our verified resistance value for each of the resistors used in this lab
