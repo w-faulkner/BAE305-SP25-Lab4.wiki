@@ -53,8 +53,8 @@ At the beginning of the lab, we tested all of the resistors with a multimeter. I
 <figure>
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab4/blob/main/Oscilloscope%20Moderate%20Gain.jpg" width="500" height="450"
-alt=" Schematic used to create Circuit Three">
-<figcaption> <h6> Figure 3. The schematic (left) provided in the lab manual to build Circuit 2 on a prototyping breadboard (right).</figcaption>
+alt=" Screen of Oscilloscope used to calculate moderate gain">
+<figcaption> <h6> Figure 4. Screen of the oscilloscope that we used to calculate moderate gain for our op-amp.</figcaption>
 </figure>
 </p>
 
